@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: dark; }
+
+  html, body {
+    background: theme(colors.bg);
+    color: theme(colors.text);
+    font-family: theme(fontFamily.body);
+    font-feature-settings: "ss01", "cv02", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection { background: theme(colors.green); color: theme(colors.bg); }
+
+  /* Subtle Bloomberg-grid backdrop + scanline */
+  body::before {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background-image:
+      linear-gradient(rgba(32,39,57,0.35) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(32,39,57,0.35) 1px, transparent 1px);
+    background-size: 80px 80px, 80px 80px;
+    background-position: 0 0;
+    opacity: .3;
+  }
+  body::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background-image:
+      radial-gradient(ellipse 70% 50% at 12% 0%,  rgba(95,222,158,0.04), transparent 60%),
+      radial-gradient(ellipse 60% 50% at 90% 100%, rgba(255,181,71,0.04), transparent 60%);
+  }
+
+  a { color: inherit; text-decoration: none; transition: color .15s, opacity .15s, border-color .15s; }
+
+  .lang-zh { font-family: theme(fontFamily.zh); letter-spacing: 0; line-height: 1.85; }
+  .lang-zh .display { font-family: theme(fontFamily.zhDisplay); }
+}
+
+@layer components {
+  .label    { @apply font-mono text-[10.5px] uppercase tracking-[0.18em] text-muted; }
+  .micro    { @apply font-mono text-[10px]   uppercase tracking-[0.2em]; }
+  .display  { font-family: theme(fontFamily.display); }
+
+  /* Terminal-style data row */
+  .data-row {
+    display: grid; grid-template-columns: 110px 1fr auto;
+    gap: 16px; padding: 9px 12px;
+    border-bottom: 1px solid theme(colors.line);
+    font-family: theme(fontFamily.mono); font-size: 12.5px;
+  }
+  .data-row:hover { background-color: rgba(32,39,57,0.4); }
+
+  .pill {
+    @apply inline-flex items-center gap-1.5 font-mono text-[10.5px] uppercase tracking-[0.14em] px-2 py-0.5 border;
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty  { text-wrap: pretty; }
+
+  .glow-green { filter: drop-shadow(0 0 8px rgba(95,222,158,.4)); }
+  .glow-amber { filter: drop-shadow(0 0 8px rgba(255,181,71,.4)); }
+  .glow-coral { filter: drop-shadow(0 0 8px rgba(255,122,107,.4)); }
+  .glow-cyan  { filter: drop-shadow(0 0 8px rgba(126,181,237,.4)); }
+}
