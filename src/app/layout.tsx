@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Gewenbo", url: "https://psyverse.fun" }],
   alternates: { canonical: "/", languages: { en: "/", "zh-CN": "/", "x-default": "/" } },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "The X Playbook · X 发布手册" }],
     title: "The X Playbook · X 发布手册",
     description: "How the X algorithm actually works, and how to post against it.",
     url: "https://x-playbook.psyverse.fun/",
@@ -25,6 +26,7 @@ export const metadata: Metadata = {
     locale: "en_US", alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "The X Playbook",
     description: "How the X algorithm actually works, and how to post against it.",
