@@ -322,6 +322,41 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      <section className="mx-auto max-w-[1500px] px-6 pb-8">
+        <div className="border border-line/80 bg-bg-2/40 rounded-2xl p-6 md:p-8">
+          <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-cyan mb-2">
+            {t({ en: "SOVEREIGN BUILDER STACK · MONETIZE YOUR DISTRIBUTION", zh: "现实主权数字军火库 · 把流量转化为直接现金流" })}
+          </div>
+          <h3 className="display font-semibold text-2xl text-text mb-2">
+            {t({ en: "Don't stop at impressions—own your checkout & APIs", zh: "别只停留在曝光——拥有自己的 0 抽成收银台与付费 API" })}
+          </h3>
+          <p className="text-muted text-sm leading-relaxed mb-5 max-w-3xl">
+            {t({
+              en: "Most creators lose $240/mo and 40 hours stitching SaaS subscriptions and platform fees. Tested across 100 live runs, unlock all 79 x402 APIs and 77 production kits for $59 (vs $1,663 individually—save $1,604), or get the Reality Sovereignty five-volume treatise (¥99 / $29).",
+              zh: "多数创作者与独立开发者每月消耗 40 小时与 $240+ 平台抽成。经 100 次实测，79 款免登 x402 API 与 77 套生产源码仅 $59 打包解锁（单买 $1,663，立省 $1,604），《现实主权》五卷本数字自贩机 ¥99 / $29 即时交付。",
+            })}
+          </p>
+          <div className="grid sm:grid-cols-2 gap-3 mb-4">
+            <a href="https://psyverse.fun/pay?src=x-playbook" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-line hover:border-cyan/60 p-4 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-dim">{t({ en: "FLAGSHIP TREATISE · $29 / ¥99", zh: "旗舰著作 · ¥99 / $29" })}</div>
+              <div className="text-sm md:text-base font-semibold mt-1 text-text">{t({ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" })}</div>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=x-playbook" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-line hover:border-cyan/60 p-4 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider text-dim">{t({ en: "PRODUCTION BUNDLE · $59 VS $1,663", zh: "生产源码合辑 · $59 对比 $1,663" })}</div>
+              <div className="text-sm md:text-base font-semibold mt-1 text-text">{t({ en: "Sovereign AI Hub (79 Tools · 77 Kits) →", zh: "Sovereign AI Hub（79 工具 · 77 源码包）→" })}</div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 font-mono text-xs text-muted">
+            <a href="https://ai-for-money.psyverse.fun/?src=x-playbook" target="_blank" rel="noopener noreferrer" className="hover:text-text underline underline-offset-4">
+              {t({ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" })}
+            </a>
+            <a href="https://psyverse.fun/payment?src=x-playbook" target="_blank" rel="noopener noreferrer" className="hover:text-text underline underline-offset-4">
+              {t({ en: "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗", zh: "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" })}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
