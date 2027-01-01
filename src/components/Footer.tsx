@@ -38,8 +38,8 @@ export default function Footer() {
             <li><a href="https://psyverse.fun" className="text-text hover:text-green transition-colors">psyverse.fun</a></li>
             <li><a href="https://psyverse.fun/atlas.html" className="text-text hover:text-green transition-colors">{t({ en: "Atlas", zh: "图册" })}</a></li>
             <li><a href="https://psyverse.fun/pay?src=x-playbook&sku=master" target="_blank" rel="noopener noreferrer" className="text-text hover:text-green transition-colors">{t({ en: "Reality Sovereignty", zh: "《现实主权》自贩机" })}</a></li>
-            <li><a href="https://psyverse.fun/pay?src=x-playbook&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-text hover:text-green transition-colors">{t({ en: "81 AI Kits ($59)", zh: "81 套源码 ($59)" })}</a></li>
-            <li><a href="https://sovereign-ai.psyverse.fun/?src=x-playbook" target="_blank" rel="noopener noreferrer" className="text-text hover:text-green transition-colors">{t({ en: "83 Live x402 APIs", zh: "83 款 x402 总站" })}</a></li>
+            <li><a href="https://psyverse.fun/pay?src=x-playbook&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-text hover:text-green transition-colors">{t({ en: "128 AI Kits ($59)", zh: "128 套源码 ($59)" })}</a></li>
+            <li><a href="https://sovereign-ai.psyverse.fun/?src=x-playbook" target="_blank" rel="noopener noreferrer" className="text-text hover:text-green transition-colors">{t({ en: "130 Live x402 APIs", zh: "130 款 x402 总站" })}</a></li>
             <li><a href="https://psyverse.fun/payment?src=x-playbook" target="_blank" rel="noopener noreferrer" className="text-text hover:text-green transition-colors">{t({ en: "Settlement", zh: "统一收款" })}</a></li>
           </ul>
         </div>

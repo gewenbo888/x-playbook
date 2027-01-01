@@ -333,8 +333,8 @@ export default function HomePage() {
           </h3>
           <p className="text-muted text-sm leading-relaxed mb-5 max-w-3xl">
             {t({
-              en: "Don't let fragmented SaaS & 10% platform fees burn $1,739 and 20 hours every week. Tested across 100 live runs, however, most creators still stitch checkouts by hand—so unlock all 83 x402 APIs and 81 production kits for $59 (vs $1,739 individually—save $1,680), or get Reality Sovereignty (¥99 / $29).",
-              zh: "别让散装 SaaS 与 10% 平台抽成每周再烧掉 20 小时与 $1,739。经 100 次实测，但是多数创作者仍自己重复手写验签，所以 83 款免登 x402 API 与 81 套生产源码仅 $59 打包解锁（单买 $1,739，立省 $1,680），《现实主权》数字自贩机 ¥99 / $29 即时交付。",
+              en: "Don't let fragmented SaaS & 10% platform fees burn $2,632 and 20 hours every week. Tested across 100 live runs, however, most creators still stitch checkouts by hand—so unlock all 83 x402 APIs and 128 production kits for $59 (vs $2,632 individually—save $2,573), or get Reality Sovereignty (¥99 / $29).",
+              zh: "别让散装 SaaS 与 10% 平台抽成每周再烧掉 20 小时与 $2,632。经 100 次实测，但是多数创作者仍自己重复手写验签，所以 130 款免登 x402 API 与 128 套生产源码仅 $59 打包解锁（单买 $2,632，立省 $2,573），《现实主权》数字自贩机 ¥99 / $29 即时交付。",
             })}
           </p>
           <div className="grid sm:grid-cols-2 gap-3 mb-4">
@@ -343,13 +343,16 @@ export default function HomePage() {
               <div className="text-sm md:text-base font-semibold mt-1 text-text">{t({ en: "Reality Sovereignty Master (?sku=master) →", zh: "《现实主权》五卷本直达结账 (?sku=master) →" })}</div>
             </a>
             <a href="https://psyverse.fun/pay?src=x-playbook&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-line hover:border-cyan/60 p-4 transition-colors">
-              <div className="font-mono text-[10px] uppercase tracking-wider text-dim">{t({ en: "PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)", zh: "生产源码合辑 · $59 对比 $1,739（立省 $1,680）" })}</div>
-              <div className="text-sm md:text-base font-semibold mt-1 text-text">{t({ en: "Sovereign AI Hub (83 Tools · 81 Kits) →", zh: "Sovereign AI Hub（83 工具 · 81 源码包）→" })}</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider text-dim">{t({ en: "PRODUCTION BUNDLE · $59 VS $2,632 (SAVE $2,573)", zh: "生产源码合辑 · $59 对比 $2,632（立省 $2,573）" })}</div>
+              <div className="text-sm md:text-base font-semibold mt-1 text-text">{t({ en: "Sovereign AI Hub (130 Tools · 128 Kits) →", zh: "Sovereign AI Hub（130 工具 · 128 源码包）→" })}</div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs text-muted">
+            <a href="https://sovereign-ai.psyverse.fun/?src=x-playbook&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="hover:text-text underline underline-offset-4">
+              {t({ en: "$9 Top-5 Starter Pack ↗", zh: "$9 核心 5 件套体验包 ↗" })}
+            </a>
             <a href="https://sovereign-ai.psyverse.fun/?src=x-playbook" target="_blank" rel="noopener noreferrer" className="hover:text-text underline underline-offset-4">
-              {t({ en: "83 Live x402 APIs ↗", zh: "83 款 x402 工具总站 ↗" })}
+              {t({ en: "130 Live x402 APIs ↗", zh: "130 款 x402 工具总站 ↗" })}
             </a>
             <a href="https://psyverse.fun/pay?src=x-playbook&sku=solofoundry#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-text underline underline-offset-4">
               {t({ en: "SoloFoundry Starter ↗", zh: "SoloFoundry 启动套件 ↗" })}
